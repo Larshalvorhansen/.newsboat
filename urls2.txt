@@ -35,3 +35,4 @@ https://www.nomadicmatt.com/feed/
 https://lifehacker.com/rss
 https://marginalrevolution.com/feed
 https://fs.blog/feed/
+https://www.artificialintelligence-news.com/feed/
